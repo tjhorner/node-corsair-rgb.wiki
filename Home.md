@@ -1,3 +1,5 @@
+Here's a list of exposed functions and constants exposed by `corsair-rgb`.
+
 ## Functions
 
 - [[initialize()|Functions:initialize]]
